@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+}
+h1{
+    background-color: red;
+    color: white;
+}
+.u1{
+    width: 84%;
+    padding: 100px;
+    padding-top: 0;
+}
+.h2{
+    margin: 10px;
+    padding: 10px;
+}
+hr{
+    margin: 10px;
+}
+.u2{
+    width: 280px;
+    margin: 20px;
+}
+.h3{
+    margin: 10px;
+    padding: 10px;
+}
+.p{
+    margin: 20px;
+    padding: 20px;
+} 
+.box{
+    display: flex;
+}
+.div1{
+    margin: 10px;
+    padding: 10px; 
+}
+button{
+   padding-left: 120px;
+   padding-right: 120px;
+   padding-top: 5px;
+   padding-bottom: 5px;
+   margin: 10px;
+}
+h5{
+    color: gray;
+}
+.h00{
+   padding: 10px;
+}
+input{
+    width: 90%;
+   margin: 10px;
+}
+.bb{
+    width: 400px;
+    padding: 10px;
+    margin: 5px;
+    background-color: black;
+    color: white;
+}
+.m{
+    width: 99%;
+    margin: 20px;
+}
+
+.v{
+   text-align: center;
+   padding: 30px;
+    background-color: black;
+    color: white;
+}
